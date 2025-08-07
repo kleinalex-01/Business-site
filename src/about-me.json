@@ -1,0 +1,18 @@
+{
+    "name": "Klein Alex",
+    "profession": "Weboldal készítés vállalkozásoknak",
+    "description": "Webfejlesztő vagyok, aki szenvedéllyel készít gyönyörű és funkcionális weboldalakat. Specializálódtam a reszponzív és felhasználóbarát webalkalmazások készítésére, amelyek segítik a vállalkozások online növekedését.",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "TypeScript"
+    ],
+    "contact": {
+        "email": "kleinalex215@gmail.com",
+        "phone": "+36 30 571 8139",
+        "facebook": "https://www.facebook.com/alex.klein.9250595/"
+    }
+}
